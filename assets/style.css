@@ -1,0 +1,76 @@
+/* ============================================================
+   职业档案产品手册 — 自定义样式
+   ============================================================ */
+
+:root {
+    --bg: #faf9f7;
+    --text: #1a1a2e;
+    --accent: #2d6a4f;
+    --accent-light: #52b788;
+    --navy: #1a365d;
+    --terra: #c05a2d;
+    --muted: #64748b;
+    --border: #e2ddd5;
+}
+
+body {
+    font-family: "PingFang SC", "Microsoft YaHei", "Helvetica Neue", sans-serif;
+    line-height: 1.8;
+    color: var(--text);
+    background: var(--bg);
+}
+
+h1, h2, h3 {
+    color: var(--navy);
+    font-weight: 700;
+}
+
+h1 { font-size: 2rem; margin-bottom: 1rem; }
+h2 { font-size: 1.5rem; margin-top: 2rem; border-bottom: 2px solid var(--accent-light); padding-bottom: 0.5rem; }
+h3 { font-size: 1.2rem; margin-top: 1.5rem; color: var(--accent); }
+
+blockquote {
+    border-left: 4px solid var(--accent-light);
+    background: #f0f7f4;
+    padding: 1rem 1.5rem;
+    margin: 1.5rem 0;
+    font-style: normal;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.5rem 0;
+}
+th {
+    background: var(--navy);
+    color: white;
+    padding: 0.75rem 1rem;
+    text-align: left;
+}
+td {
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid var(--border);
+}
+tr:hover { background: #f5f7f5; }
+
+code {
+    background: #f0f0f0;
+    padding: 0.2rem 0.5rem;
+    border-radius: 4px;
+    font-size: 0.9em;
+}
+
+pre {
+    background: #1e1e2e;
+    color: #cdd6f4;
+    padding: 1rem 1.5rem;
+    border-radius: 8px;
+    overflow-x: auto;
+}
+
+pre code {
+    background: none;
+    padding: 0;
+    color: inherit;
+}

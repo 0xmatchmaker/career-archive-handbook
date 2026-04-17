@@ -1,0 +1,20 @@
+[book]
+authors = ["职业档案产品团队"]
+language = "zh-CN"
+title = "职业档案产品手册"
+description = "职业档案（Career Archive）产品的完整操作手册与方法论指南"
+
+[build]
+build-dir = "book-html"
+
+[output.html]
+default-theme = "light"
+theme = "."
+additional-css = ["assets/style.css"]
+
+[output.html.playground]
+editable = false
+copyable = true
+
+[output.html.search]
+enable = true
